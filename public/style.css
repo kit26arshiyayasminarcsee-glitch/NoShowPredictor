@@ -1,0 +1,166 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d8f3dc, #b7e4c7, #95d5b2);
+    color: #163b2c;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d8f3dc;
+    font-size: 15px;
+}
+
+/* Main Section */
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+/* Welcome Section */
+.welcome {
+    background: #2d6a4f;
+    color: white;
+    padding: 28px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.welcome h2 {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.welcome p {
+    line-height: 1.6;
+    color: #e8f5e9;
+}
+
+/* Form Container */
+.form-container {
+    background: #f0fff4;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(20,83,45,0.15);
+    border: 1px solid #74c69d;
+}
+
+.form-container h2 {
+    color: #14532d;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #95d5b2;
+    padding-bottom: 12px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1b4332;
+}
+
+/* Input Fields */
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #74c69d;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #163b2c;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border: 2px solid #2d6a4f;
+    box-shadow: 0 0 6px #95d5b2;
+}
+
+/* Predict Button */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: #15803d;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #14532d;
+    transform: translateY(-2px);
+}
+
+/* Prediction Result */
+.result-container {
+    margin-top: 25px;
+    background: #d8f3dc;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 6px solid #2d6a4f;
+    text-align: center;
+}
+
+.result-container h2 {
+    color: #14532d;
+    margin-bottom: 12px;
+}
+
+.result-container p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    .welcome, .form-container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
