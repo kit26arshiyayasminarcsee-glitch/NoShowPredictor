@@ -7,6 +7,7 @@
 #include <iomanip>
 #include <sstream>
 #include <stdexcept>
+#include <cstdlib>
 
 #include "httplib.h"
 
@@ -296,14 +297,18 @@ int main()
         }
     );
 
-    cout << "CarePredict Server Started!" << endl;
-    cout << "Open http://localhost:8080" << endl;
+   cout << "CarePredict Server Started!" << endl;
 
-    if (!server.listen("127.0.0.1", 8080))
-    {
-        cout << "Error: could not start server (is port 8080 already in use?)" << endl;
-        return 1;
-    }
+const char* portEnv = std::getenv("PORT");
+int port = portEnv ? std::stoi(portEnv) : 10000;
+
+cout << "Server running on port: " << port << endl;
+
+if (!server.listen("0.0.0.0", port))
+{
+    cout << "Error: could not start server" << endl;
+    return 1;
+}
 
     return 0;
 }
