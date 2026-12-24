@@ -18,5 +18,5 @@ g++ predictor.cpp -o predictor.exe -lws2\_32
 
 
 
-Open http://localhost:8080
+
 
